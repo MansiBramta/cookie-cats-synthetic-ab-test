@@ -33,7 +33,7 @@ The data includes one deliberately implausible player (49,854 rounds), which the
 
 | File | What it is |
 |---|---|
-| `make_synthetic.ipynb` | Generates the dataset (fixed random seed, so the output is reproducible) |
+| `make_synthetic.py` | Generates the dataset (fixed random seed, so the output is reproducible) |
 | `cookie_cats_synthetic.csv` | The generated dataset |
 | `cookie_cats.ipynb` | The full analysis notebook |
 | `requirements.txt` | Python libraries needed |
@@ -48,7 +48,7 @@ The data includes one deliberately implausible player (49,854 rounds), which the
    ```
 2. (Optional) Regenerate the data. It recreates `cookie_cats_synthetic.csv`:
    ```
-   python make_synthetic.ipynb
+   python make_synthetic.py
    ```
 3. Open `cookie_cats.ipynb` in Jupyter or VS Code and run all cells.
 

@@ -1,2 +1,62 @@
-# cookie-cats-synthetic-ab-test
-Synthetic Cookie Cats-style A/B test dataset and analysis: SRM checks, z-test, bootstrap, Bayesian and power analysis. No real player data.
+# Synthetic Cookie Cats A/B Test
+
+Code, data and analysis for my Towards Data Science article, **Learning A/B Testing With a Mobile Game: A Complete Walkthrough**.
+
+## About the data
+
+**The data is synthetic.** It was generated to mirror the structure and headline results of the well-known Cookie Cats A/B test (same group sizes, retention rates and skew in game rounds), so the analysis is easy to compare with other tutorials. No real player records are used. The conclusions illustrate the method, not findings about the real game.
+
+The dataset has 90,189 rows and 5 columns:
+
+| Column | Meaning |
+|---|---|
+| `userid` | Unique player ID |
+| `version` | `gate_30` (gate at level 30) or `gate_40` (gate at level 40) |
+| `sum_gamerounds` | Game rounds played in the first 14 days |
+| `retention_1` | Did the player come back 1 day after installing? (True/False) |
+| `retention_7` | Did the player come back 7 days after installing? (True/False) |
+
+The data includes one deliberately implausible player (49,854 rounds), which the article uses to demonstrate outlier handling.
+
+## What the analysis covers
+
+- Data quality checks
+- Sample ratio mismatch (SRM) checks: binomial, chi-square, z-test, G-test and Bayesian
+- Outlier detection and removal
+- Retention comparison: z-test, chi-square and logistic regression
+- Bootstrap confidence interval for the retention gap
+- Bayesian A/B test (Beta-Binomial)
+- Game rounds: Mann-Whitney U test
+- Power analysis
+
+## Files
+
+| File | What it is |
+|---|---|
+| `make_synthetic.ipynb` | Generates the dataset (fixed random seed, so the output is reproducible) |
+| `cookie_cats_synthetic.csv` | The generated dataset |
+| `cookie_cats.ipynb` | The full analysis notebook |
+| `requirements.txt` | Python libraries needed |
+| `LICENSE` | MIT licence (code) |
+| `LICENSE-DATA.md` | CC0 licence (data) |
+
+## How to run it
+
+1. Install the libraries:
+   ```
+   pip install -r requirements.txt
+   ```
+2. (Optional) Regenerate the data. It recreates `cookie_cats_synthetic.csv`:
+   ```
+   python make_synthetic.ipynb
+   ```
+3. Open `cookie_cats.ipynb` in Jupyter or VS Code and run all cells.
+
+## Licences
+
+- **Code:** MIT (see `LICENSE`)
+- **Data:** CC0 1.0, public domain dedication (see `LICENSE-DATA.md`)
+
+## Author
+
+Mansi Bramta

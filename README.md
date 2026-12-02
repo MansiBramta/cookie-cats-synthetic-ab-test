@@ -1,5 +1,7 @@
 # Synthetic Cookie Cats A/B Test
 
+📝 **Published article:** [A/B Testing Explained: Three Methods, One 0.82-Point Retention Drop](https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop/) (Towards Data Science)
+
 Code, data and analysis for my Towards Data Science article, **Learning A/B Testing With a Mobile Game: A Complete Walkthrough**.
 
 ## About the data
@@ -36,6 +38,7 @@ The data includes one deliberately implausible player (49,854 rounds), which the
 | `make_synthetic.py` | Generates the dataset (fixed random seed, so the output is reproducible) |
 | `cookie_cats_synthetic.csv` | The generated dataset |
 | `cookie_cats.ipynb` | The full analysis notebook |
+| `cookie_cats.md` | The full Blog notebook |
 | `requirements.txt` | Python libraries needed |
 | `LICENSE` | MIT licence (code) |
 | `LICENSE-DATA.md` | CC0 licence (data) |
@@ -60,3 +63,11 @@ The data includes one deliberately implausible player (49,854 rounds), which the
 ## Author
 
 Mansi Bramta
+
+## Links
+
+| Resource | Link |
+|---|---|
+| LinkedIn | [Mansi Bramta](https://www.linkedin.com/in/mansi-bramta-65358741b) |
+| Medium blog | [Learning A/B Testing With a Mobile Game: A Complete Walkthrough](https://medium.com/@mansibramta12/learning-a-b-testing-with-a-mobile-game-a-complete-walkthrough-cf233d437ac2) |
+| Kaggle notebook (real data) | [ab_testing](https://www.kaggle.com/code/mansibramta/ab-testing) |
